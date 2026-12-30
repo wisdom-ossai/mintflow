@@ -1,5 +1,5 @@
 """
-Mintflow API — main application entry point with full Swagger/OpenAPI documentation.
+Mint2Save API — main application entry point with full Swagger/OpenAPI documentation.
 """
 import logging
 from contextlib import asynccontextmanager
@@ -64,7 +64,7 @@ else:
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    logger.info(f"Starting Mintflow API v{settings.APP_VERSION} [{settings.APP_ENV}]")
+    logger.info(f"Starting Mint2Save API v{settings.APP_VERSION} [{settings.APP_ENV}]")
 
     if settings.SCHEDULER_ENABLED:
         setup_scheduler()
@@ -77,14 +77,14 @@ async def lifespan(app: FastAPI):
 
     if settings.SCHEDULER_ENABLED and scheduler.running:
         scheduler.shutdown(wait=False)
-    logger.info("Mintflow API shutting down")
+    logger.info("Mint2Save API shutting down")
 
 
 # ─── App ───────────────────────────────────────────────────────────────────
 # Disable FastAPI's built-in docs — we serve custom ones below with branding.
 
 app = FastAPI(
-    title="Mintflow API",
+    title="Mint2Save API",
     version="1.0.0",
     docs_url=None,    # custom endpoint below
     redoc_url=None,   # custom endpoint below
@@ -134,7 +134,7 @@ async def generic_exception_handler(request: Request, exc: Exception):
 @app.get("/docs", include_in_schema=False)
 async def swagger_ui():
     """
-    Branded Swagger UI with Mintflow colours and custom configuration.
+    Branded Swagger UI with Mint2Save colours and custom configuration.
     Accessible in development and staging — disabled in production.
     """
     if settings.is_production:
@@ -142,7 +142,7 @@ async def swagger_ui():
 
     html = get_swagger_ui_html(
         openapi_url="/openapi.json",
-        title="Mintflow API — Documentation",
+        title="Mint2Save API — Documentation",
         swagger_favicon_url="https://mintflow.app/favicon.ico",
         swagger_ui_parameters={
             "defaultModelsExpandDepth": 1,       # show schemas collapsed
@@ -155,12 +155,12 @@ async def swagger_ui():
         },
     )
 
-    # Inject Mintflow brand styles over Swagger defaults
+    # Inject Mint2Save brand styles over Swagger defaults
     branded = html.body.decode().replace(
         "</head>",
         """
 <style>
-  /* ── Mintflow brand overrides ─────────────────────────────── */
+  /* ── Mint2Save brand overrides ─────────────────────────────── */
   :root {
     --mintflow-green: #2EAD6A;
     --mintflow-dark:  #0A2E1C;
@@ -176,7 +176,7 @@ async def swagger_ui():
 
   /* Logo replacement */
   .swagger-ui .topbar-wrapper .link::before {
-    content: "🌱 mintflow api";
+    content: "🌱 mint2save api";
     font-family: Georgia, serif;
     font-size: 20px;
     font-style: italic;
@@ -260,7 +260,7 @@ async def redoc_ui():
 
     return get_redoc_html(
         openapi_url="/openapi.json",
-        title="Mintflow API — Reference",
+        title="Mint2Save API — Reference",
         redoc_favicon_url="https://mintflow.app/favicon.ico",
         with_google_fonts=True,
     )
@@ -309,7 +309,7 @@ async def health():
 @app.get("/", include_in_schema=False)
 async def root():
     return {
-        "message": "Mintflow API",
+        "message": "Mint2Save API",
         "version": settings.APP_VERSION,
         "docs": "/docs",
         "redoc": "/redoc",

@@ -1,4 +1,4 @@
-# Mintflow — Deployment Guide
+# Mint2Save — Deployment Guide
 
 Step-by-step from zero to live on Railway, App Store, and Google Play.
 
@@ -139,7 +139,7 @@ curl https://api.mintflow.app/health
 # Expected: {"status":"ok","version":"1.0.0","env":"production"}
 
 curl https://api.mintflow.app/docs
-# Expected: Mintflow Swagger UI (disabled in production — 404 is correct)
+# Expected: Mint2Save Swagger UI (disabled in production — 404 is correct)
 ```
 
 ### 2.6 Plaid production
@@ -279,7 +279,7 @@ Secret: (generate and add to Railway as REVENUECAT_WEBHOOK_SECRET)
 3. SKU: `mintflow-ios-001`
 4. Fill in:
 
-- App name: Mintflow
+- App name: Mint2Save
 - Primary language: English
 - Category: Finance
 - Sub-category: Personal Finance
@@ -295,13 +295,13 @@ Secret: (generate and add to Railway as REVENUECAT_WEBHOOK_SECRET)
 **App description (App Store):**
 
 ```
-Mintflow — Your money, flowing forward.
+Mint2Save — Your money, flowing forward.
 
 Track every dollar. Hit your savings goals. Pay off debt faster.
 
-Mintflow is the personal finance app that goes beyond tracking — it coaches you.
+Mint2Save is the personal finance app that goes beyond tracking — it coaches you.
 
-WHAT MINTFLOW DOES:
+WHAT MINT2SAVE DOES:
 • Automatically imports transactions from 10,000+ US banks via Plaid
 • Categorizes every expense using AI — needs vs wants
 • Tracks your monthly spending against a budget
@@ -311,8 +311,8 @@ WHAT MINTFLOW DOES:
 • Delivers monthly AI insights written in plain English
 
 PRIVACY FIRST:
-Mintflow is read-only. It cannot move money or modify your accounts. Your banking
-credentials never pass through Mintflow — they stay with Plaid, the same
+Mint2Save is read-only. It cannot move money or modify your accounts. Your banking
+credentials never pass through Mint2Save — they stay with Plaid, the same
 technology used by major US banks.
 
 PLANS:

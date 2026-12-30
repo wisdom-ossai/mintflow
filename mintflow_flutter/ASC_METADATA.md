@@ -1,6 +1,6 @@
 # App Store Connect metadata (copy into ASC)
 
-**Name:** Mintflow  
+**Name:** Mint2Save  
 **Subtitle:** Your money, flowing forward  
 **Bundle ID:** app.mintflow.ios  
 **SKU:** mintflow-ios-001  
@@ -11,13 +11,13 @@
 ## Description
 
 ```
-Mintflow — Your money, flowing forward.
+Mint2Save — Your money, flowing forward.
 
 Track every dollar. Hit your savings goals. Pay off debt faster.
 
-Mintflow is the personal finance app that goes beyond tracking — it coaches you.
+Mint2Save is the personal finance app that goes beyond tracking — it coaches you.
 
-WHAT MINTFLOW DOES:
+WHAT MINT2SAVE DOES:
 • Automatically imports transactions from 10,000+ US banks via Plaid
 • Categorizes every expense using AI — needs vs wants
 • Tracks your monthly spending against a budget
@@ -27,8 +27,8 @@ WHAT MINTFLOW DOES:
 • Delivers monthly AI insights written in plain English
 
 PRIVACY FIRST:
-Mintflow is read-only. It cannot move money or modify your accounts. Your banking
-credentials never pass through Mintflow — they stay with Plaid, the same
+Mint2Save is read-only. It cannot move money or modify your accounts. Your banking
+credentials never pass through Mint2Save — they stay with Plaid, the same
 technology used by major US banks.
 
 PLANS:

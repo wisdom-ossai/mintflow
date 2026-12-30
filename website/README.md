@@ -1,4 +1,4 @@
-# Mintflow legal / marketing pages
+# Mint2Save legal / marketing pages
 
 Static pages for App Store required URLs:
 

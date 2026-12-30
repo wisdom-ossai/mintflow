@@ -288,7 +288,7 @@ class _ProfileScreenState extends State<ProfileScreen>
       const SizedBox(height: MintflowSpacing.lg),
       Center(
         child: Text(
-          'Mintflow v1.0.0',
+          'Mint2Save v1.0.0',
           style: MintflowTextStyles.overline.copyWith(
             color: MintflowColors.textTertiary(context),
           ),

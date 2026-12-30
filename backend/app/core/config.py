@@ -33,7 +33,7 @@ class Settings(BaseSettings):
 
     # App
     APP_ENV: str = "development"
-    APP_NAME: str = "Mintflow API"
+    APP_NAME: str = "Mint2Save API"
     APP_VERSION: str = "1.0.0"
     SECRET_KEY: str
     ALLOWED_ORIGINS: str = "http://localhost:4444"
@@ -64,7 +64,7 @@ class Settings(BaseSettings):
 
     # Resend transactional email
     RESEND_API_KEY: str = ""
-    EMAIL_FROM: str = "Mintflow <noreply@mintflow.app>"
+    EMAIL_FROM: str = "Mint2Save <noreply@mint2save.com>"
 
     # Plaid
     PLAID_CLIENT_ID: str

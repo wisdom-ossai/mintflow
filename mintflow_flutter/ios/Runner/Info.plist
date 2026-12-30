@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Mintflow</string>
+	<string>Mint2Save</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>mintflow</string>
+	<string>mint2save</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -53,9 +53,9 @@
 		<false/>
 	</dict>
 	<key>NSCameraUsageDescription</key>
-	<string>Mintflow uses the camera to scan receipts for automatic transaction entry.</string>
+	<string>Mint2Save uses the camera to scan receipts for automatic transaction entry.</string>
 	<key>NSFaceIDUsageDescription</key>
-	<string>Use Face ID to securely access your Mintflow account.</string>
+	<string>Use Face ID to securely access your Mint2Save account.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>Choose a photo to upload as a receipt for a transaction.</string>
 	<key>UIApplicationSceneManifest</key>

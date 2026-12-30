@@ -195,6 +195,10 @@ async def create_transaction(
     Detects CC payments and marks them appropriately.
     Merchant cache hits are free; Claude runs only when `allow_ai` is True.
     """
+    from app.services.account_access import require_owned_account
+
+    await require_owned_account(db, str(user_id), payload.account_id)
+
     is_cc_payment = _is_cc_payment(
         payload.description or "",
         payload.merchant_name or "",

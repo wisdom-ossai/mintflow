@@ -56,4 +56,4 @@ install:
 	$(VENV)/pip install -r requirements.txt
 
 setup: install migrate seed
-	@echo "\n✓ Mintflow backend ready. Run 'make dev' to start."
+	@echo "\n✓ Mint2Save backend ready. Run 'make dev' to start."

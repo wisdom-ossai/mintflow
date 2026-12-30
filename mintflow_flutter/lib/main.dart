@@ -16,7 +16,7 @@ import 'data/datasources/service_locator.dart';
 import 'presentation/cubits/cubits.dart';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Mintflow — main.dart
+// Mint2Save — main.dart
 // Entry point. Critical path: dotenv → cache → ServiceLocator → first frame.
 // Firebase + RevenueCat + FCM defer until after the first frame.
 // Auth session = tokens in FlutterSecureStorage (FastAPI JWT).
@@ -156,7 +156,7 @@ class _MintflowAppState extends State<MintflowApp> {
       child: BlocBuilder<ThemeCubit, ThemeMode>(
         builder: (context, mode) {
           return MaterialApp.router(
-            title: 'Mintflow',
+            title: 'Mint2Save',
             debugShowCheckedModeBanner: false,
             theme: MintflowTheme.light,
             darkTheme: MintflowTheme.dark,

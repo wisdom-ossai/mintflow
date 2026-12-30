@@ -67,7 +67,7 @@ String _fromDio(DioException e) {
     return 'Too many attempts. Wait a moment, then try again.';
   }
   if (status != null && status >= 500) {
-    return 'Mintflow hit a problem on our side. Try again shortly.';
+    return 'Mint2Save hit a problem on our side. Try again shortly.';
   }
 
   if (detail != null &&
@@ -124,5 +124,5 @@ bool _looksLikeNetwork(String text) {
 }
 
 const _networkMessage =
-    'We couldn’t reach Mintflow’s servers. Check your internet connection, '
+    'We couldn’t reach Mint2Save’s servers. Check your internet connection, '
     'or try again in a moment.';

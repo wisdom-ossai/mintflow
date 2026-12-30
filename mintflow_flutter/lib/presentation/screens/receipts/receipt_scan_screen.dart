@@ -124,7 +124,7 @@ class _ReceiptScanScreenState extends State<ReceiptScanScreen> {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
-                  'Mintflow reads the total and merchant, then logs an expense. '
+                  'Mint2Save reads the total and merchant, then logs an expense. '
                   'The photo is not stored.',
                   style: MintflowTextStyles.bodyMedium.copyWith(
                     color: MintflowColors.textSecondary(context),

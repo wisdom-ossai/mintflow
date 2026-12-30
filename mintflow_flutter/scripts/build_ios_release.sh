@@ -14,8 +14,8 @@ echo "Building IPA → API_BASE_URL=$API_BASE_URL"
 flutter pub get
 flutter build ipa --release \
   --dart-define="API_BASE_URL=${API_BASE_URL}" \
-  --dart-define="REVENUECAT_IOS_PUBLIC_KEY=${REVENUECAT_IOS_PUBLIC_KEY}" \
-  ${GOOGLE_CLIENT_ID:+--dart-define="GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID}"} \
-  ${GOOGLE_IOS_CLIENT_ID:+--dart-define="GOOGLE_IOS_CLIENT_ID=${GOOGLE_IOS_CLIENT_ID}"}
+  --dart-define="REVENUECAT_IOS_KEY=${REVENUECAT_IOS_PUBLIC_KEY}" \
+  --export-options-plist=ios/ExportOptions.plist
+# Google client IDs are read from the bundled .env, not from dart-defines.
 
 echo "IPA at build/ios/ipa/*.ipa — upload via Xcode Organizer or Transporter."

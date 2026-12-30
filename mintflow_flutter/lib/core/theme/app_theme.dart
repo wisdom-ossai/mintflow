@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Mintflow Design System
+// Mint2Save Design System
 // Brand: navy (#05122B) + mint (#2CE683) + white. Calm, modern, trustworthy.
-// Token names kept for compatibility; values remapped to Mintflow palette.
+// Token names kept for compatibility; values remapped to Mint2Save palette.
 // ─────────────────────────────────────────────────────────────────────────────
 
 // ── Color palette ─────────────────────────────────────────────────────────────
@@ -12,7 +12,7 @@ import 'package:flutter/services.dart';
 class MintflowColors {
   MintflowColors._();
 
-  // Brand navy / mint (legacy green* names map to Mintflow navy+mint)
+  // Brand navy / mint (legacy green* names map to Mint2Save navy+mint)
   static const green900 = Color(0xFF05122B); // navy
   static const green600 = Color(0xFF1EA35D); // deep mint
   static const green500 = Color(0xFF24C974); // mid mint
@@ -20,7 +20,7 @@ class MintflowColors {
   static const green100 = Color(0xFFB8F5D4); // mint soft
   static const green50 = Color(0xFFE8FBF2); // mint wash
 
-  // Accents (mapped to mint-adjacent neutrals — no gold in Mintflow brand)
+  // Accents (mapped to mint-adjacent neutrals — no gold in Mint2Save brand)
   static const gold500 = Color(0xFF1EA35D);
   static const gold400 = Color(0xFF2CE683);
   static const gold300 = Color(0xFF6EF0A8);

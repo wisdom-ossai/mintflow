@@ -270,7 +270,7 @@ class _ResetTopPanel extends StatelessWidget {
                         color: MintflowColors.onMint(context), size: 18),
                   ),
                   const SizedBox(width: 8),
-                  Text('Mintflow',
+                  Text('Mint2Save',
                       style: MintflowTextStyles.displaySmall.copyWith(
                         color: MintflowColors.cream,
                         fontFamily: 'DMSerifDisplay',

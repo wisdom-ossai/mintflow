@@ -1,4 +1,4 @@
-# Mintflow iOS App Store — operator checklist
+# Mint2Save iOS App Store — operator checklist
 
 Code parity for marketed features (goals, debt, OCR, bill reminders, paywall legal links) is in the repo. Complete these **operator** steps before TestFlight → Review.
 
@@ -33,7 +33,7 @@ Follow [DEPLOYMENT.md](DEPLOYMENT.md) Parts 1–2:
 
 1. Enroll Apple Developer Program
 2. App ID `app.mintflow.ios` with Sign In with Apple + Push Notifications
-3. New App: Mintflow · Finance · SKU `mintflow-ios-001`
+3. New App: Mint2Save · Finance · SKU `mintflow-ios-001`
 4. Fill `ios/ExportOptions.plist` `teamID` (replace `YOUR_TEAM_ID`)
 
 ## 5. IAP + RevenueCat
@@ -54,7 +54,7 @@ Release build:
 ```bash
 flutter build ipa --release \
   --dart-define=API_BASE_URL=https://api.mintflow.app \
-  --dart-define=REVENUECAT_IOS_PUBLIC_KEY=appl_YOUR_KEY
+  --dart-define=REVENUECAT_IOS_KEY=appl_YOUR_KEY
 ```
 
 ## 6. TestFlight QA

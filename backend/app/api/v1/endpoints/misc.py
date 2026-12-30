@@ -289,7 +289,7 @@ async def export_transactions_csv(
         ])
 
     buf.seek(0)
-    filename = f"mintflow-transactions-{datetime.now(timezone.utc).strftime('%Y%m%d')}.csv"
+    filename = f"mint2save-transactions-{datetime.now(timezone.utc).strftime('%Y%m%d')}.csv"
     return StreamingResponse(
         iter([buf.getvalue()]),
         media_type="text/csv",

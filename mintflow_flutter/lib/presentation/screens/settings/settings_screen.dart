@@ -249,7 +249,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         : 'seed';
                     final label = tier[0].toUpperCase() + tier.substring(1);
                     return Text(
-                      'Mintflow · $label · v1.0.0',
+                      'Mint2Save · $label · v1.0.0',
                       textAlign: TextAlign.center,
                       style: MintflowTextStyles.overline.copyWith(
                         color: MintflowColors.textTertiary(context),

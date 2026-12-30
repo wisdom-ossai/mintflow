@@ -347,9 +347,9 @@ class _InsightBody extends StatelessWidget {
           borderRadius: MintflowRadius.lg_,
           onTap: () => SharePlus.instance.share(
             ShareParams(
-              text: 'My $monthLabel Mintflow summary:\n'
+              text: 'My $monthLabel Mint2Save summary:\n'
                   '${state.insight.summary}\n\n'
-                  'Track yours at mintflow.app',
+                  'Tracked with Mint2Save',
             ),
           ),
           child: Container(

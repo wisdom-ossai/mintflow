@@ -18,6 +18,7 @@ from app.models.models import (
     User,
 )
 from app.schemas.schemas import ReceiptOcrResult
+from app.services.account_access import require_owned_account
 from app.services.ocr_service import extract_receipt
 from app.services.transaction_service import auto_categorize
 
@@ -44,6 +45,8 @@ async def ocr_receipt(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail="Upload a JPEG, PNG, or WebP receipt image.",
         )
+
+    await require_owned_account(db, str(current_user.id), account_id)
 
     image_bytes = await file.read()
     try:

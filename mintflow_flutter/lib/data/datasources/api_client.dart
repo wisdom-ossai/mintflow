@@ -9,7 +9,7 @@ import '../models/models.dart';
 import 'token_store.dart';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Mintflow API Client
+// Mint2Save API Client
 // Wraps all HTTP calls to the FastAPI backend.
 // JWT is injected automatically via AuthInterceptor; 401 triggers one refresh.
 // ─────────────────────────────────────────────────────────────────────────────
@@ -228,7 +228,7 @@ class MintflowApiClient {
     final disposition = res.headers.value('content-disposition') ?? '';
     final match = RegExp(r'filename="?([^";]+)"?').firstMatch(disposition);
     final filename = match?.group(1) ??
-        'mintflow-transactions-${DateTime.now().toUtc().toIso8601String().substring(0, 10).replaceAll('-', '')}.csv';
+        'mint2save-transactions-${DateTime.now().toUtc().toIso8601String().substring(0, 10).replaceAll('-', '')}.csv';
     return (bytes: res.data ?? <int>[], filename: filename);
   }
 

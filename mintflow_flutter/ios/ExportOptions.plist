@@ -23,11 +23,5 @@
 
   <key>destination</key>
   <string>export</string>
-
-  <key>provisioningProfiles</key>
-  <dict>
-    <key>app.mintflow.ios</key>
-    <string>Mintflow App Store Distribution</string>
-  </dict>
 </dict>
 </plist>

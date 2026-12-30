@@ -300,7 +300,7 @@ class _UpgradeSoftGateSheet extends StatelessWidget {
                 child: Text(
                   replaceRoute
                       ? 'Upgrades aren’t available in this build yet. You can keep going with manual tracking and upgrade later.'
-                      : 'Upgrades aren’t available right now. You can go back and keep using Mintflow — try again later.',
+                      : 'Upgrades aren’t available right now. You can go back and keep using Mint2Save — try again later.',
                   style: MintflowTextStyles.bodySmall.copyWith(
                     color: MintflowColors.textPrimary(context),
                   ),

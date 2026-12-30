@@ -1,5 +1,5 @@
 """
-Access-token JWT mint/verify for Mintflow-issued credentials.
+Access-token JWT mint/verify for Mint2Save-issued credentials.
 """
 from __future__ import annotations
 

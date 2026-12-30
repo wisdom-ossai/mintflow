@@ -206,7 +206,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             ScaffoldMessenger.of(context).showSnackBar(
               const SnackBar(
                 content: Text(
-                  'Bank connected, but Mintflow couldn’t sync yet. Open Linked accounts later to retry.',
+                  'Bank connected, but Mint2Save couldn’t sync yet. Open Linked accounts later to retry.',
                 ),
                 backgroundColor: MintflowColors.green900,
               ),
@@ -440,7 +440,7 @@ class _Step1Welcome extends StatelessWidget {
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         const SizedBox(height: 8),
         const _StepHeader(
-          title: 'Welcome to\nMintflow',
+          title: 'Welcome to\nMint2Save',
           subtitle: '7 days free — no card needed.',
         ),
         const SizedBox(height: 28),
@@ -592,7 +592,7 @@ class _Step2Target extends StatelessWidget {
             const SizedBox(width: 8),
             Expanded(
                 child: Text(
-              'Mintflow suggests 70% of income as a starting target.',
+              'Mint2Save suggests 70% of income as a starting target.',
               style: MintflowTextStyles.bodySmall
                   .copyWith(color: MintflowColors.green600),
             )),
@@ -705,7 +705,7 @@ class _Step3Connect extends StatelessWidget {
               ]),
               const SizedBox(height: 12),
               Text(
-                'Your credentials never touch Mintflow — Plaid handles the '
+                'Your credentials never touch Mint2Save — Plaid handles the '
                 'secure connection. Read-only access only.',
                 style: MintflowTextStyles.bodySmall
                     .copyWith(color: MintflowColors.textSecondary(context)),
@@ -777,7 +777,7 @@ class _Step3Connect extends StatelessWidget {
             const SizedBox(width: 8),
             Expanded(
                 child: Text(
-              'Read-only access. Mintflow cannot move money or '
+              'Read-only access. Mint2Save cannot move money or '
               'modify your accounts.',
               style: MintflowTextStyles.overline.copyWith(
                   color: MintflowColors.textSecondary(context),

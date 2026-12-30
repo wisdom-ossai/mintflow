@@ -1,5 +1,5 @@
 ---
-name: Mintflow
+name: Mint2Save
 description: Personal finance that keeps your money in motion — calm navy, mint action, trustworthy clarity.
 colors:
   navy: "#05122B"
@@ -87,19 +87,19 @@ components:
     textColor: "{colors.mint-mid}"
 ---
 
-# Design System: Mintflow
+# Design System: Mint2Save
 
 ## Overview
 
 **Creative North Star: "Calm Ledger Light"** *(inferred from `MintflowColors` brand comments — navy + mint, calm, modern, trustworthy; no PRODUCT.md interview yet)*
 
-Mintflow is an Operate-mode personal finance app. The UI should feel like a clear monthly ledger under cool daylight: navy brand chrome for authority, mint for progress and primary action, cream paper for reading. Density stays scannable — one primary task per screen, amounts in Poppins, UI chrome in DM Sans.
+Mint2Save is an Operate-mode personal finance app. The UI should feel like a clear monthly ledger under cool daylight: navy brand chrome for authority, mint for progress and primary action, cream paper for reading. Density stays scannable — one primary task per screen, amounts in Poppins, UI chrome in DM Sans.
 
 Brand expresses through palette, type pairing, and the budget ring — not through glassmorphism, purple glow, or dashboard-stat clutter.
 
 **Key Characteristics:**
 - Navy headers / mint CTAs / cream canvases
-- Material 3 scaffolding with Mintflow tokens (not Dynamic Color by default — brand-first static schemes)
+- Material 3 scaffolding with Mint2Save tokens (not Dynamic Color by default — brand-first static schemes)
 - Light and dark are first-class `ThemeData` schemes
 - Adaptive shell: bottom bar &lt; 840dp, navigation rail ≥ 840dp
 - Motion is ease-out only; honor Reduce Motion / disable animations

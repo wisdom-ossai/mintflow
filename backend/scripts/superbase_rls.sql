@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════════
--- Mintflow — Supabase Row Level Security (RLS) Policies
+-- Mint2Save — Supabase Row Level Security (RLS) Policies
 -- Run this in the Supabase SQL editor after running Alembic migrations.
 -- ═══════════════════════════════════════════════════════════════════════════
 

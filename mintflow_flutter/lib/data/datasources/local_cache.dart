@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Mintflow Local Cache
+// Mint2Save Local Cache
 // Replaces hive_flutter. Uses shared_preferences for lightweight JSON caching.
 // Purpose: reduce API calls for frequently-read, slow-changing data.
 //

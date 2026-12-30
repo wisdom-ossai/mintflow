@@ -15,6 +15,7 @@ from app.core.auth import CurrentUser
 from app.db.session import get_db
 from app.models.models import GoalStatus, SavingsGoal
 from app.schemas.schemas import GoalContribute, GoalCreate, GoalRead, GoalUpdate, OKResponse
+from app.services.account_access import require_owned_account
 
 router = APIRouter(prefix="/goals", tags=["goals"])
 
@@ -90,6 +91,8 @@ async def create_goal(
                 ),
             )
 
+    await require_owned_account(db, str(current_user.id), payload.linked_account_id)
+
     current = payload.current_amount or Decimal("0")
     goal = SavingsGoal(
         user_id=current_user.id,
@@ -118,6 +121,8 @@ async def update_goal(
 ):
     goal = await _get_user_goal(db, str(current_user.id), goal_id)
     data = payload.model_dump(exclude_unset=True)
+    if "linked_account_id" in data:
+        await require_owned_account(db, str(current_user.id), data["linked_account_id"])
     if "name" in data and data["name"] is not None:
         data["name"] = data["name"].strip()
     for key, value in data.items():

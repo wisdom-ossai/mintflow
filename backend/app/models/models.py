@@ -1,5 +1,5 @@
 """
-SQLAlchemy ORM models for Mintflow.
+SQLAlchemy ORM models for Mint2Save.
 UUID primary keys; API is the only DB client (no Supabase RLS).
 """
 import uuid

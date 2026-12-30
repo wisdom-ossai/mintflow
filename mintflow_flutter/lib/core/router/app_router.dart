@@ -31,7 +31,7 @@ import '../../presentation/screens/settings/settings_screen.dart';
 import '../../presentation/screens/subscription/paywall_screen.dart';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Mintflow Router — wired to real screen implementations
+// Mint2Save Router — wired to real screen implementations
 // ─────────────────────────────────────────────────────────────────────────────
 
 class MintflowRoutes {

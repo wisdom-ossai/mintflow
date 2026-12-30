@@ -16,7 +16,7 @@ Individuals managing personal spending who want to see where money goes this mon
 
 ## Product Purpose
 
-**Mintflow** (repo/app name; product family also documented as Flowra) is personal-finance tracking with AI coaching: budget ring vs monthly target, transactions (manual + Plaid), insights, goals, bills, and tiered Pro features.
+**Mint2Save** (repo/app name; product family also documented as Flowra) is personal-finance tracking with AI coaching: budget ring vs monthly target, transactions (manual + Plaid), insights, goals, bills, and tiered Pro features.
 
 Success for a user: complete signup → onboarding (name, income, spending target, optional bank link) → understand spend vs target on Home → act on transactions/insights/bills without fake data once APIs are wired.
 
@@ -28,7 +28,7 @@ Budget-ring-first Home plus needs/wants and Claude-backed insights, with explici
 
 - Tagline / motion language: money “in motion” / flowing forward *(app description + fullstack skill)*.
 - Visual system owned by `DESIGN.md` (navy + mint + cream) — do not redefine here.
-- Plaid trust copy: credentials never touch Mintflow; read-only access.
+- Plaid trust copy: credentials never touch Mint2Save; read-only access.
 - Copy should stay short and specific (e.g. “of $3,500 spent”), not generic fintech fluff.
 
 ## Capabilities
@@ -57,6 +57,6 @@ Target WCAG-oriented mobile a11y: labeled fields, ≥48dp targets, Reduce Motion
 
 ## Open Decisions
 
-- Whether public brand name is **Mintflow** vs **Flowra** in store listings and marketing *(repo uses both)*.
+- Whether public brand name is **Mint2Save** vs **Flowra** in store listings and marketing *(repo uses both)*.
 - Android Dynamic Color: intentionally off (brand-first) per `DESIGN.md`.
 - Web client: documented in product skill; this Flutter package is mobile-first adaptive.

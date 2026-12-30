@@ -117,7 +117,7 @@ class _SplashScreenState extends State<SplashScreen>
                 const BrandLogo(size: 88),
                 const SizedBox(height: 20),
                 Text(
-                  'Mintflow',
+                  'Mint2Save',
                   style: MintflowTextStyles.displayLarge.copyWith(
                     color: MintflowColors.cream,
                     fontFamily: 'Poppins',

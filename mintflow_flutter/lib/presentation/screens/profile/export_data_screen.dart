@@ -48,8 +48,8 @@ class _ExportDataScreenState extends State<ExportDataScreen> {
       await SharePlus.instance.share(
         ShareParams(
           files: [XFile(file.path, mimeType: 'text/csv')],
-          subject: 'Mintflow transactions',
-          text: 'Your Mintflow transaction export',
+          subject: 'Mint2Save transactions',
+          text: 'Your Mint2Save transaction export',
         ),
       );
     } on DioException catch (e) {

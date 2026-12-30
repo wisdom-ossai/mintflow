@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_theme.dart';
 
-/// Mintflow brand logo mark.
+/// Mint2Save brand logo mark.
 class BrandLogo extends StatelessWidget {
   final double size;
   final bool showWordmark;
@@ -42,7 +42,7 @@ class BrandLogo extends StatelessWidget {
         mark,
         SizedBox(width: gap),
         Text(
-          'Mintflow',
+          'Mint2Save',
           style: TextStyle(
             fontFamily: 'Poppins',
             fontSize: size * 0.55,

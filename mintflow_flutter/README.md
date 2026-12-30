@@ -1,8 +1,8 @@
-# Mintflow — Flutter Frontend
+# Mint2Save — Flutter Frontend
 
 > Your money, flowing forward.
 
-Cross-platform Flutter app (iOS · Android · Web) for the Mintflow personal finance platform.
+Cross-platform Flutter app (iOS · Android · Web) for the Mint2Save personal finance platform.
 
 ---
 
@@ -11,7 +11,7 @@ Cross-platform Flutter app (iOS · Android · Web) for the Mintflow personal fin
 ```
 lib/
 ├── core/
-│   ├── theme/         app_theme.dart       — Mintflow design system (colors, typography, theme)
+│   ├── theme/         app_theme.dart       — Mint2Save design system (colors, typography, theme)
 │   ├── router/        app_router.dart      — GoRouter with auth guards + bottom nav shell
 │   └── utils/         format.dart          — Currency, date, and debt formatting helpers
 ├── data/
@@ -208,7 +208,7 @@ resolved. Hive was removed and replaced with `shared_preferences` +
 `MintflowCache` (a thin TTL wrapper in `lib/data/datasources/local_cache.dart`).
 
 `shared_preferences` is maintained by the Flutter team, requires zero codegen,
-and is more than sufficient for Mintflow's caching needs (dashboard summaries,
+and is more than sufficient for Mint2Save's caching needs (dashboard summaries,
 goals, bills, user profile). Sensitive data (JWT token) stays in
 `flutter_secure_storage` as before.
 

@@ -1,7 +1,7 @@
 import 'package:intl/intl.dart';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Mintflow formatting utilities — formatters are cached (hot-path safe).
+// Mint2Save formatting utilities — formatters are cached (hot-path safe).
 // ─────────────────────────────────────────────────────────────────────────────
 
 class MintflowFormat {

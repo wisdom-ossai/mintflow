@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_theme.dart';
 
-/// Flat hairline card used across Mintflow surfaces.
+/// Flat hairline card used across Mint2Save surfaces.
 class MintCard extends StatelessWidget {
   final Widget child;
   final EdgeInsetsGeometry? padding;

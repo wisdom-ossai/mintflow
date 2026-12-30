@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// Mintflow domain models
+// Mint2Save domain models
 // Pure Dart — no Flutter dependency. Serializable with json_annotation.
 // ─────────────────────────────────────────────────────────────────────────────
 

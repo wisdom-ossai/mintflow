@@ -164,7 +164,7 @@ class _CheckEmailScreenState extends State<CheckEmailScreen>
                   _StepDivider(),
                   _Step(
                     number: '2',
-                    text: 'Find the email from Mintflow',
+                    text: 'Find the email from Mint2Save',
                     active: true,
                   ),
                   _StepDivider(),

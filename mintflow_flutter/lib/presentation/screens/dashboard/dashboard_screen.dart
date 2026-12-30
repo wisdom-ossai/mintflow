@@ -912,7 +912,7 @@ class _CoachingTeaserState extends State<_CoachingTeaser> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              'Mintflow insight',
+              'Mint2Save insight',
               style: MintflowTextStyles.overline.copyWith(
                 color: MintflowColors.green400,
               ),

@@ -1,5 +1,5 @@
 """
-Mintflow API — OpenAPI / Swagger documentation configuration.
+Mint2Save API — OpenAPI / Swagger documentation configuration.
 
 Centralises all spec metadata: tags, descriptions, contact, license,
 server definitions, and security schemes. Keeps main.py clean.
@@ -13,7 +13,7 @@ TAGS_METADATA = [
     {
         "name": "auth",
         "description": (
-            "Authentication via Mintflow-issued JWTs. "
+            "Authentication via Mint2Save-issued JWTs. "
             "`POST /v1/auth/signup`, `/login`, `/google`, `/apple`, and `/refresh` mint tokens. "
             "Send `Authorization: Bearer <access_token>` on protected routes."
         ),
@@ -137,7 +137,7 @@ SERVERS = [
 
 def build_openapi_schema(app):
     """
-    Build a fully enriched OpenAPI schema with Mintflow branding,
+    Build a fully enriched OpenAPI schema with Mint2Save branding,
     server definitions, security schemes, and tag ordering.
     Called once and cached by FastAPI.
     """
@@ -145,13 +145,13 @@ def build_openapi_schema(app):
         return app.openapi_schema
 
     schema = get_openapi(
-        title="Mintflow API",
+        title="Mint2Save API",
         version="1.0.0",
         summary="Personal finance tracking and AI coaching API",
         description="""
 ## Overview
 
-**Mintflow** is a personal finance tracking platform that helps individuals
+**Mint2Save** is a personal finance tracking platform that helps individuals
 understand and control their money. This API powers the iOS, Android, and
 Web clients.
 
@@ -197,7 +197,7 @@ After expiry, users revert to Seed unless they upgrade.
 
 ## Credit card handling
 
-Mintflow uses a **two-account model** for credit cards:
+Mint2Save uses a **two-account model** for credit cards:
 
 - Purchases made on a credit card → counted as **expenses** on the transaction date
 - Credit card bill payments from a bank account → **excluded** from spend totals
@@ -253,13 +253,13 @@ The limit is enforced at the API gateway layer on Railway.
 ## Contact & support
 
 - **Website:** [mintflow.app](https://mintflow.app)
-- **Support:** support@mintflow.app
+- **Support:** support@mint2save.com
 - **Status:** [status.mintflow.app](https://status.mintflow.app)
         """,
         contact={
-            "name": "Mintflow Support",
+            "name": "Mint2Save Support",
             "url": "https://mintflow.app",
-            "email": "support@mintflow.app",
+            "email": "support@mint2save.com",
         },
         license_info={
             "name": "Proprietary",

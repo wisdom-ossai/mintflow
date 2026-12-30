@@ -144,7 +144,7 @@ class _AddBillScreenState extends State<AddBillScreen> {
             contentPadding: EdgeInsets.zero,
             title: Text('Autopay', style: MintflowTextStyles.labelMedium),
             subtitle: Text(
-              'Reminder only — Mintflow does not move money',
+              'Reminder only — Mint2Save does not move money',
               style: MintflowTextStyles.overline
                   .copyWith(color: MintflowColors.textSecondary(context)),
             ),
